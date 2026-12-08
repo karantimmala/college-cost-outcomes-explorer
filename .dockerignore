@@ -1,0 +1,12 @@
+.git/
+.gitignore
+.env
+.pytest_cache/
+**/.pytest_cache/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+experiments/results/*
+!experiments/results/.gitkeep
+
