@@ -1,6 +1,6 @@
 # College Cost and Student Outcomes Explorer
 
-A complete Phase II database project for DSCI 551. It loads a real U.S. Department of Education College Scorecard snapshot into a normalized MySQL database, creates an embedded MongoDB comparison, and serves six meaningful queries through a four-tab Streamlit application.
+It loads a real U.S. Department of Education College Scorecard snapshot into a normalized MySQL database, creates an embedded MongoDB comparison, and serves six meaningful queries through a four-tab Streamlit application.
 
 The included sample contains 50 four-year institutions from California and Texas, eight reporting years (2017-2024), family-income net prices, completion/admissions/Pell measures, and the latest field-of-study programs. The downloader can expand the sample when you have your own free `api.data.gov` key.
 
